@@ -1,0 +1,5 @@
+title: 内核开发学习
+description: 记录内核开发、OS 竞赛和 Rust 学习
+markdown: kramdown
+permalink: /posts/:year/:month/:day/:title/
+timezone: Asia/Shanghai
