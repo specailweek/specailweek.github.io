@@ -69,3 +69,8 @@ description: "从两个赛道、内核开发的具体工作和初学者的准备
 - [2026 年操作系统设计赛：OS 功能挑战赛道](https://course.educg.net/pages/contest/contest.jsp?contestCID=0&contestID=Y8zmbRcqh1Q&doVisit=true&my=false)
 - [操作系统设计赛官网](https://os.xtnl.org.cn/#/)
 - [rCore-Tutorial-Book-v3](https://rcore-os.cn/rCore-Tutorial-Book-v3/)
+
+
+## 接下来：从认识竞赛到动手实践
+
+如果你也好奇这些准备工作最终会怎样落到一次真实实验里，可以继续阅读 [Kairix 初赛复现（一）：从双架构启动到 LTP 阻塞排查](/posts/2027/01/01/kairix-preliminary-progress/)。文章记录了启动、专项测试、遇到的阻塞，以及目前仍未完成的工作。
